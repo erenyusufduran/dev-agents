@@ -1,0 +1,32 @@
+{
+  "stacks": {
+    "js": {
+      "eslint": { "require_clean_lint": true, "forbid_console": true },
+      "tests": { "require_unit_tests": true },
+      "docs": { "require_readme_changes": false }
+    },
+    "ts": {
+      "eslint": { "require_clean_lint": true, "forbid_console": true, "forbid_any": true },
+      "service_layer": { "controllers_thin": true, "no_db_calls_in_controller": true },
+      "tests": { "require_unit_tests": true, "min_coverage": 0.6 },
+      "security": { "validate_user_input": true, "hash_passwords": true },
+      "docs": { "require_readme_changes": false }
+    },
+    "nestjs": {
+      "eslint": { "require_clean_lint": true, "forbid_console": true, "forbid_any": true },
+      "service_layer": { "controllers_thin": true, "no_db_calls_in_controller": true },
+      "nest_modularity": { "module_controller_service_repository": true, "providers_in_module": true, "use_dto_validation": true },
+      "tests": { "require_unit_tests": true, "min_coverage": 0.6 },
+      "security": { "validate_user_input": true },
+      "docs": { "require_readme_changes": false }
+    }
+  },
+  "repos": [
+    {
+      "org": "DisProjectTeam",
+      "project": "ERDIS",
+      "repoPattern": "erdis-authentication",
+      "rules": { "stack": "ts" }
+    }
+  ]
+}
